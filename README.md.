@@ -1,0 +1,21 @@
+
+# Uso de Listas e Dicionários em Python
+
+## Introdução
+Este projeto apresenta o uso de listas e dicionários na linguagem Python para armazenar e organizar informações.
+
+## Objetivo
+Demonstrar como listas e dicionários podem ser utilizados para cadastrar, armazenar, exibir e pesquisar dados.
+
+## Funcionamento
+O programa possui as seguintes funções:
+- Cadastro de alunos;
+- Armazenamento dos dados;
+- Exibição dos alunos cadastrados;
+- Pesquisa de alunos.
+
+## Linguagem utilizada
+Python
+
+## Autor
+João
